@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Info Page</title>
+    <!-- jQuery CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        #profile-pic {
+            width: 200px;
+            height: auto;
+            border: 2px solid #333;
+        }
+    </style>
+</head>
+<body>
+    <h2>My Personal Information</h2>
+    <img id="profile-pic" src="photo.jpg" alt="My Picture">
+    <p><strong>ID Number:</strong> 2025-10136</p>
+    <p><strong>Firstname:</strong> RHEA MAE</p>
+    <p><strong>Lastname:</strong> QUIZON</p>
+    <p><strong>Course:</strong> MASTER OF SCIENCE IN INFORMATION TECHNOLOGY</p>
+    <p><strong>Year:</strong> 1ST YEAR</p>
+
+    <script>
+        // jQuery hide/show on hover
+        $(document).ready(function(){
+            $("#profile-pic").hover(
+                function(){ $(this).hide(); },   // when mouse enters
+                function(){ $(this).show(); }    // when mouse leaves
+            );
+        });
+    </script>
+</body>
+</html>
